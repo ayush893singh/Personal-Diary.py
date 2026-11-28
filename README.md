@@ -80,6 +80,6 @@ Ayush Singh
 
 GitHub: "ayush893singh" (https://github.com/ayush893singh)
 
-License
+# License
 
 This project is open-source and available for educational purposes.
