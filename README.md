@@ -43,12 +43,6 @@ Default Password: "1234"
 
 # Project Structure
 
-Personal-Diary/
-│
-├── Personal Diary.py
-├── diary.txt
-└── README.md
-
 Note: The "diary.txt" file is automatically created when the first diary entry is saved.
 
 # Learning Objectives
