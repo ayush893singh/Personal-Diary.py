@@ -41,10 +41,6 @@ python "Personal Diary.py"
 
 Default Password: "1234"
 
-# Project Structure
-
-Note: The "diary.txt" file is automatically created when the first diary entry is saved.
-
 # Learning Objectives
 
 This project helps beginners understand:
